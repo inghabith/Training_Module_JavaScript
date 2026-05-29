@@ -1,0 +1,11 @@
+{
+  "products": [
+    {
+      "product_name": "coco",
+      "product_price": "2000",
+      "description": "amarillo",
+      "id": "NzeGINNHDaE"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
